@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .cafe-wrap {
+    @apply tw-bg-white tw-text-neutral-900;
+  }
+
+  .cafe-shell {
+    @apply tw-mx-auto tw-w-full tw-max-w-[1100px] tw-px-[18px] tw-py-12;
+  }
+
+  .cafe-kicker {
+    @apply tw-text-xs tw-uppercase tw-tracking-[0.12em] tw-text-neutral-600;
+  }
+  .cafe-h1 {
+    @apply tw-mt-2 tw-text-3xl sm:tw-text-4xl tw-font-semibold tw-tracking-tight;
+  }
+  .cafe-lead {
+    @apply tw-mt-3 tw-text-neutral-600 tw-max-w-[70ch];
+  }
+
+  .cafe-card {
+    @apply tw-bg-white tw-border tw-border-neutral-200 tw-rounded-nexus tw-shadow-soft tw-p-4;
+  }
+
+  .cafe-title {
+    @apply tw-text-xl tw-font-semibold tw-tracking-tight;
+  }
+  .cafe-muted {
+    @apply tw-text-sm tw-text-neutral-600;
+  }
+
+  .cafe-btn {
+    @apply tw-inline-flex tw-items-center tw-justify-center tw-gap-2
+      tw-rounded-[14px] tw-px-3 tw-py-2 tw-text-sm tw-font-semibold
+      tw-transition tw-duration-150;
+  }
+  .cafe-btn-primary {
+    @apply cafe-btn tw-bg-neutral-900 tw-text-white hocus:tw-bg-neutral-800;
+  }
+  .cafe-btn-outline {
+    @apply cafe-btn tw-border tw-border-neutral-200 tw-bg-white tw-text-neutral-900 hocus:tw-bg-neutral-50;
+  }
+
+  .cafe-badge {
+    @apply tw-inline-flex tw-items-center tw-rounded-full tw-border tw-border-neutral-200
+      tw-bg-white tw-px-2 tw-py-0.5 tw-text-xs tw-text-neutral-600;
+  }
+
+  .cafe-input {
+    @apply tw-w-full tw-rounded-[14px] tw-border tw-border-neutral-200 tw-bg-white
+      tw-px-3 tw-py-2 tw-text-sm tw-outline-none focus:tw-border-neutral-400;
+  }
+
+  .cafe-hero{
+  @apply tw-relative tw-w-full tw-min-h-[340px] sm:tw-min-h-[460px] tw-overflow-hidden
+    tw-flex tw-items-center tw-justify-center tw-text-left;
+
+  background-image:
+    linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.55)),
+    url("../img/cafeteria1.jpg");
+  background-size: cover;
+  background-position: center;
+  }
+
+
+  .cafe-hero-inner{
+  @apply tw-relative tw-z-10 tw-mx-auto tw-w-full tw-max-w-[460px]
+    tw-px-[18px] tw-py-12;
+  }
+
+}

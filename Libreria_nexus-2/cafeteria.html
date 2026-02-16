@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafetería | Nexus</title>
+
+    <link rel="stylesheet" href="css.css" />
+    <link rel="stylesheet" href="dist/cafeteria.tw.css" />
+
+    <script src="js.js" defer></script>
+    <script src="jsCafeteria.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">· NEXUS ·</a>
+
+        <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+          <span class="sr-only">Abrir menú</span>
+          ☰
+        </button>
+
+        <nav class="nav" id="primary-nav" aria-label="Navegación principal">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="libreria.html">Librería</a>
+          <a class="nav-link" href="coworking.html">Co-working</a>
+          <a class="nav-link" href="cafeteria.html">Cafetería</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="tw-cafe" class="cafe-wrap">
+        <section class="cafe-hero">
+          <div class="tw-absolute tw-inset-0 tw-bg-black/45"></div>
+
+          <div class="cafe-hero-inner">
+            <p class="cafe-kicker tw-text-white/90">Cafetería · Pedido · Recogida</p>
+            <h1 class="cafe-h1 tw-text-white">Cafetería Nexus</h1>
+            <p class="cafe-lead tw-text-white/90">
+              Haz tu pedido aquí y recógelo en la barra cuando esté listo.
+            </p>
+          </div>
+        </section>
+
+        <div class="cafe-shell">
+          <div class="tw-grid tw-gap-6 lg:tw-grid-cols-3">
+            <section class="lg:tw-col-span-2">
+              <div class="tw-flex tw-items-end tw-justify-between tw-gap-4 tw-flex-wrap">
+                <div>
+                  <h2 class="cafe-title">Productos disponibles</h2>
+                  <p class="cafe-muted">
+                    Tiempo medio: <span class="cafe-badge">5–10 min</span>
+                  </p>
+                </div>
+
+                <div class="tw-w-full sm:tw-w-[320px]">
+                  <label class="tw-block tw-text-xs tw-text-neutral-600 tw-mb-1" for="search">Buscar</label>
+                  <input id="search" class="cafe-input" placeholder="Café, té, tostada..." />
+                </div>
+              </div>
+
+              <div
+                id="productGrid"
+                class="tw-mt-4 tw-grid tw-gap-4 tw-[grid-template-columns:repeat(auto-fit,minmax(220px,1fr))]"
+              ></div>
+            </section>
+
+            <aside class="lg:tw-sticky lg:tw-top-24 lg:tw-self-start">
+              <div class="cafe-card">
+                <div class="tw-flex tw-items-center tw-justify-between">
+                  <h2 class="cafe-title">Tu pedido</h2>
+                  <button id="clearCart" class="cafe-btn-outline" type="button">Vaciar</button>
+                </div>
+
+                <div class="tw-mt-3 tw-border-t tw-border-neutral-200"></div>
+
+                <div id="cartList" class="tw-mt-3 tw-grid tw-gap-3"></div>
+
+                <div class="tw-mt-3 tw-border-t tw-border-neutral-200"></div>
+
+                <div class="tw-mt-3 tw-flex tw-items-center tw-justify-between tw-text-sm">
+                  <span class="tw-text-neutral-600">Total</span>
+                  <strong id="cartTotal">0,00 €</strong>
+                </div>
+
+                <button
+                  id="placeOrder"
+                  class="cafe-btn-primary tw-mt-3 tw-w-full disabled:tw-opacity-50 disabled:tw-cursor-not-allowed"
+                  type="button"
+                  disabled
+                >
+                  Realizar pedido
+                </button>
+              </div>
+            </aside>
+          </div>
+
+          <section class="tw-mt-10">
+            <div class="tw-flex tw-items-end tw-justify-between tw-gap-4 tw-flex-wrap">
+              <div>
+                <h2 class="cafe-title">Historial de pedidos</h2>
+                <p class="cafe-muted">Pedidos anteriores (localStorage).</p>
+              </div>
+              <button id="clearHistory" class="cafe-btn-outline" type="button">Borrar historial</button>
+            </div>
+
+            <div class="cafe-card tw-mt-4 tw-overflow-auto">
+              <table class="tw-w-full tw-text-sm">
+                <thead class="tw-text-left tw-text-neutral-600">
+                  <tr class="tw-border-b tw-border-neutral-200">
+                    <th class="tw-py-2 tw-pr-4">Pedido</th>
+                    <th class="tw-py-2 tw-pr-4">Hora</th>
+                    <th class="tw-py-2 tw-pr-4">Items</th>
+                    <th class="tw-py-2 tw-pr-4">Total</th>
+                    <th class="tw-py-2">Estado</th>
+                  </tr>
+                </thead>
+                <tbody id="orderHistory"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p class="footer-brand">Nexus</p>
+          <p class="footer-text">Librería · Cafetería · Coworking</p>
+        </div>
+
+        <div class="footer-right">
+          <a class="footer-link" href="contact.html">Contacto</a>
+          <a class="footer-link" href="privacy.html">Privacidad</a>
+          <a class="footer-link" href="instagram.html">Instagram</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <small>© <span id="year"></span> Nexus. Todos los derechos reservados.</small>
+      </div>
+    </footer>
+  </body>
+</html>

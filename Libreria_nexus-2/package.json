@@ -1,0 +1,8 @@
+
+
+{
+  "scripts": {
+    "dev:cafe": "tailwindcss -c tailwind.config.js -i ./src/cafeteria.tailwind.css -o ./dist/cafeteria.tw.css --watch",
+    "build:cafe": "tailwindcss -c tailwind.config.js -i ./src/cafeteria.tailwind.css -o ./dist/cafeteria.tw.css --minify"
+  }
+}
